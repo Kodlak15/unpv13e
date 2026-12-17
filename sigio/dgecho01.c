@@ -1,5 +1,5 @@
 /* include dgecho1 */
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 static int		sockfd;
 

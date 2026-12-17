@@ -1,7 +1,7 @@
 #ifndef	__unpicmp_h
 #define	__unpicmp_h
 
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 #define	ICMPD_PATH		"/tmp/icmpd"	/* server's well-known pathname */
 

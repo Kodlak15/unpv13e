@@ -1,4 +1,4 @@
-#include	"unp.h"
+#include	"../../lib/unp.h"
 
 #undef	MAXLINE
 #define	MAXLINE	20		/* to see datagram truncation */

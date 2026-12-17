@@ -1,5 +1,5 @@
 /* include udp_server */
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 int
 udp_server_reuseaddr(const char *host, const char *serv, socklen_t *addrlenp)

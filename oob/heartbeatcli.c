@@ -1,4 +1,4 @@
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 static int		servfd;
 static int		nsec;			/* #seconds betweeen each alarm */

@@ -2,7 +2,7 @@
 #ifndef	__unp_xti_h
 #define	__unp_xti_h
 
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 #include	<xti.h>
 #ifdef	HAVE_XTI_INET_H

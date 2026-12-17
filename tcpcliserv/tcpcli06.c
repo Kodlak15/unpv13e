@@ -1,7 +1,7 @@
 /* Test version of client that sends one line without a newline,
    to break tcpservselect01.c */
 
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 int
 main(int argc, char **argv)

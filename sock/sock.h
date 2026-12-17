@@ -7,7 +7,7 @@
  * It is provided "as is" without express or implied warranty.
  */
 
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 #include	<sys/uio.h>
 #ifdef	__bsdi__

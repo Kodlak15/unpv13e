@@ -1,4 +1,4 @@
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 /*
  * See that gethostbyname2() with an address string as the first argument

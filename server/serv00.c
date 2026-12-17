@@ -1,5 +1,5 @@
 /* include serv00 */
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 int
 main(int argc, char **argv)

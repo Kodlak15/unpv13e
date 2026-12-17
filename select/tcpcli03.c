@@ -1,5 +1,5 @@
 /* Test shutdown(fd,SHUT_RD) and see what happens */
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 int
 main(int argc, char **argv)

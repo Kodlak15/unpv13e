@@ -1,5 +1,5 @@
 /* include readline */
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 ssize_t
 readline(int fd, void *vptr, size_t maxlen)

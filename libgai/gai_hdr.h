@@ -1,4 +1,4 @@
-#include	"unp.h"
+#include	"../lib/unp.h"
 #include	<ctype.h>		/* isxdigit(), etc. */
 
 		/* following internal flag cannot overlap with other AI_xxx flags */

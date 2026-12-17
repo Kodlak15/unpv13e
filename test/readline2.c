@@ -1,5 +1,5 @@
 /* include readline */
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 static ssize_t
 my_read(int fd, char *ptr)

@@ -1,4 +1,4 @@
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 /*
  * Test program for getaddrinfo() and getnameinfo().

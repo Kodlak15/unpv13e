@@ -1,4 +1,4 @@
-#include	"unp.h"
+#include	"../lib/unp.h"
 
 	/* globals */
 extern struct sockaddr_in	servaddr, cliaddr;

@@ -1,4 +1,4 @@
-#include	"unp.h"
+#include	"../../lib/unp.h"
 #include	<ctype.h>		/* isxdigit(), etc. */
 #include	<arpa/nameser.h>
 #include	<resolv.h>		/* res_init, _res */

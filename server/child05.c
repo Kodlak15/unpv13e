@@ -1,5 +1,5 @@
 /* include child_make */
-#include	"unp.h"
+#include	"../lib/unp.h"
 #include	"child.h"
 
 Child	*cptr;		/* array of Child structures; calloc'ed */
